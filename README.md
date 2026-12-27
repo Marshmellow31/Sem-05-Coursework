@@ -1,4 +1,4 @@
-# Semester 5 coursework
+# Semester 5 coursework at IIIT Vadodara
 
 Study guides, worked examples and lab programs for five computer science subjects. Each subject has a `notes/` folder. The four subjects with programming exercises also have a `labs/` folder.
 
