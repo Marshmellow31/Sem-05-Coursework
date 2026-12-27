@@ -1,0 +1,7 @@
+System started successfully.
+User logged in.
+WARNING Disk space is low.
+Application is running.
+ERROR Database connection failed.
+User logged out.
+WARNING Network is slow.
